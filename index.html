@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naval Counter-UAS Simulator</title>
+    <style>
+        body {
+            background: #0b1525;
+            color: #ffffff;
+            font-family: sans-serif;
+            padding: 25px;
+        }
+        h1 {
+            color: #60a5fa;
+        }
+        section {
+            background: #17263b;
+            border: 1px solid #38506b;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        button, select, input {
+            padding: 10px;
+            margin: 5px;
+            border-radius: 5px;
+        }
+        button {
+            cursor: pointer;
+        }
+        label, output {
+            display: block;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Naval Counter-UAS Simulator</h1>
+    <p>해군 함정 대드론 교육용 모의 시뮬레이터</p>
+
+    <section id="navigation"></section>
+    <section id="classification"></section>
+    <section id="landing"></section>
+
+    <script src="navigation.js"></script>
+    <script src="assessment.js"></script>
+    <script src="landing.js"></script>
+
+</body>
+</html>
